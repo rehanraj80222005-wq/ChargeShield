@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ ChargeShield
+# 🛡️ DefendCharge AI
 ### **Autonomous Dispute Viability Classifier & Evidence Representment Engine**
 *An AI-driven risk management system designed to eliminate merchant margin loss from friendly fraud, illegitimate chargebacks, and gateway dispute penalties.*
 
